@@ -54,12 +54,13 @@
     <div class="dropdown">
         <button class="dropdown-btn">파일</button>
         <div class="dropdown-content">
-            <a title="프로젝트 JSON은 시트와 레이아웃·규칙·설정을 불러옵니다. 일반 데이터 JSON은 파일에 포함된 시트 데이터로 현재 데이터를 교체합니다." onclick="document.getElementById('json-file').click();"><span class="material-symbols-outlined" style="vertical-align: middle; font-size: 18px; margin-right: 5px;">file_open</span> JSON 불러오기</a>
-            <a title="선택한 JSON에서 데이터만 현재 메인 시트에 적용합니다. 다른 시트와 규칙은 유지하고, 남아 있는 열 설정은 보존하며 삭제된 열의 설정과 유효하지 않은 참조는 정리합니다." onclick="document.getElementById('main-sheet-json-file').click();"><span class="material-symbols-outlined" style="vertical-align: middle; font-size: 18px; margin-right: 5px;">upload_file</span> 메인 시트 JSON 불러오기</a>
-            <a title="프로젝트 JSON에서 현재 메인 시트의 데이터와 시트별 레이아웃·서식·차트를 불러옵니다. 다른 시트와 전역 규칙·앱 설정은 유지합니다." onclick="document.getElementById('full-main-sheet-json-file').click();"><span class="material-symbols-outlined" style="vertical-align: middle; font-size: 18px; margin-right: 5px;">dataset</span> 메인 시트 전체 JSON 불러오기</a>
+            <a title="프로젝트 JSON은 시트와 레이아웃·규칙·설정을 불러옵니다. 일반 데이터 JSON은 파일에 포함된 시트 데이터로 현재 데이터를 교체합니다. 룰 시트만 담긴 파일은 현재 프로젝트의 룰 시트만 갱신합니다." onclick="document.getElementById('json-file').click();"><span class="material-symbols-outlined" style="vertical-align: middle; font-size: 18px; margin-right: 5px;">file_open</span> JSON 불러오기</a>
+            <a title="선택한 JSON에서 데이터만 현재 메인 시트에 적용합니다. 다른 시트와 규칙은 유지하고, 남아 있는 열 설정은 보존하며 삭제된 열의 설정과 유효하지 않은 참조는 정리합니다." onclick="document.getElementById('main-sheet-json-file').click();"><span class="material-symbols-outlined" style="vertical-align: middle; font-size: 18px; margin-right: 5px;">upload_file</span> 현재 시트 JSON으로 갱신</a>
+            <a title="파일의 모든 메인 시트를 갱신하고 없는 시트는 추가합니다. 프로젝트 JSON은 데이터와 레이아웃·서식·차트를, 전체 시트 JSON은 데이터만 적용합니다. 파일에 없는 시트와 전역 규칙·앱 설정은 유지합니다." onclick="document.getElementById('full-main-sheet-json-file').click();"><span class="material-symbols-outlined" style="vertical-align: middle; font-size: 18px; margin-right: 5px;">dataset</span> 전체 시트 JSON으로 갱신</a>
             <hr style="margin: 5px 0; border: 0; border-top: 1px solid var(--border-color);">
             <a onclick="downloadCurrentSheetData();"><span class="material-symbols-outlined" style="vertical-align: middle; font-size: 18px; margin-right: 5px;">description</span> 현재 시트 JSON 다운로드</a>
             <a onclick="downloadAllSheetsData();"><span class="material-symbols-outlined" style="vertical-align: middle; font-size: 18px; margin-right: 5px;">library_books</span> 전체 시트 JSON 다운로드</a>
+            <a title="룰 시트(#)만 색상·서식과 함께 저장합니다. JSON 불러오기로 열면 룰 시트만 갱신합니다." onclick="downloadRuleSheetsData();"><span class="material-symbols-outlined" style="vertical-align: middle; font-size: 18px; margin-right: 5px;">rule</span> 룰 시트 JSON 다운로드</a>
             <a onclick="saveProject();"><span class="material-symbols-outlined" style="vertical-align: middle; font-size: 18px; margin-right: 5px;">save</span> 프로젝트 JSON파일 다운로드</a>
         </div>
     </div>
